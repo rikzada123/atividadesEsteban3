@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "exercicio1073/1.0.0": {
+        "runtime": {
+          "exercicio1073.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "exercicio1073/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

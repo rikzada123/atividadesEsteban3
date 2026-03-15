@@ -1,0 +1,14 @@
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\atividade em c#\exercicio1074\obj\Debug\net10.0\exercicio1074.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\atividade em c#\exercicio1074\obj\Debug\net10.0\exercicio1074.AssemblyInfoInputs.cache
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\atividade em c#\exercicio1074\obj\Debug\net10.0\exercicio1074.AssemblyInfo.cs
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\atividade em c#\exercicio1074\obj\Debug\net10.0\exercicio1074.csproj.CoreCompileInputs.cache
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\atividade em c#\exercicio1074\bin\Debug\net10.0\exercicio1074.exe
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\atividade em c#\exercicio1074\bin\Debug\net10.0\exercicio1074.deps.json
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\atividade em c#\exercicio1074\bin\Debug\net10.0\exercicio1074.runtimeconfig.json
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\atividade em c#\exercicio1074\bin\Debug\net10.0\exercicio1074.dll
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\atividade em c#\exercicio1074\bin\Debug\net10.0\exercicio1074.pdb
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\atividade em c#\exercicio1074\obj\Debug\net10.0\exercicio1074.dll
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\atividade em c#\exercicio1074\obj\Debug\net10.0\refint\exercicio1074.dll
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\atividade em c#\exercicio1074\obj\Debug\net10.0\exercicio1074.pdb
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\atividade em c#\exercicio1074\obj\Debug\net10.0\exercicio1074.genruntimeconfig.cache
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\atividade em c#\exercicio1074\obj\Debug\net10.0\ref\exercicio1074.dll
